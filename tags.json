@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "flarez",
+  "kind": "instrument",
+  "family": "Synth",
+  "style": "polysynth",
+  "tags": ["drone", "ambient", "noise", "semi-modular", "filter", "effects"],
+  "clap": ["instrument", "synthesizer"],
+  "vst3": "Instrument|Synth"
+}

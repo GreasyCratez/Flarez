@@ -1,0 +1,18 @@
+{
+  "name": "Flarez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.2.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Flrz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/flarez-arm32.so",
+  "file64": "VST/flarez-arm64.so",
+  "description": "Drone machine: four banks of five free saws, two noise boxes, two playable oscillators, two filters, two effect slots and a slow sky of LFOs, stick and sequencer.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

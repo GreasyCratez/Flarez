@@ -1,0 +1,2047 @@
+{
+ "params": [
+  {
+   "index": 0,
+   "name": "Master",
+   "display": "70 %",
+   "default": 0.7,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 1,
+   "name": "D1 Saw 1",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 2,
+   "name": "D1 Saw 2",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 3,
+   "name": "D1 Saw 3",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 4,
+   "name": "D1 Saw 4",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 5,
+   "name": "D1 Saw 5",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 6,
+   "name": "D1 Tune 1",
+   "display": "C1",
+   "default": 0.7742,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 7,
+   "name": "D1 Tune 2",
+   "display": "G1",
+   "default": 0.4,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 8,
+   "name": "D1 Tune 3",
+   "display": "G2",
+   "default": 0.23809999999999998,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 9,
+   "name": "D1 Tune 4",
+   "display": "G3",
+   "default": 0.15,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 10,
+   "name": "D1 Tune 5",
+   "display": "G4",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 11,
+   "name": "D1 Volt",
+   "display": "0 %",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 12,
+   "name": "D1 Attack",
+   "display": "50 ms",
+   "default": 0.35,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 13,
+   "name": "D1 Release",
+   "display": "598 ms",
+   "default": 0.55,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 14,
+   "name": "D1 Hold",
+   "display": "Off",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 15,
+   "name": "D1 Light Amt",
+   "display": "20 %",
+   "default": 0.2,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 16,
+   "name": "D1 Light Src",
+   "display": "Room",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Room",
+    "LFO A",
+    "LFO B",
+    "Stick X",
+    "Stick Y",
+    "Sequencer",
+    "Noise 3",
+    "Noise 6"
+   ]
+  },
+  {
+   "index": 17,
+   "name": "D2 Saw 1",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 18,
+   "name": "D2 Saw 2",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 19,
+   "name": "D2 Saw 3",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 20,
+   "name": "D2 Saw 4",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 21,
+   "name": "D2 Saw 5",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 22,
+   "name": "D2 Tune 1",
+   "display": "G0",
+   "default": 0.6129,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 23,
+   "name": "D2 Tune 2",
+   "display": "C2",
+   "default": 0.65,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 24,
+   "name": "D2 Tune 3",
+   "display": "C3",
+   "default": 0.47619999999999996,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 25,
+   "name": "D2 Tune 4",
+   "display": "C4",
+   "default": 0.4,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 26,
+   "name": "D2 Tune 5",
+   "display": "C5",
+   "default": 0.2632,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 27,
+   "name": "D2 Volt",
+   "display": "0 %",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 28,
+   "name": "D2 Attack",
+   "display": "50 ms",
+   "default": 0.35,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 29,
+   "name": "D2 Release",
+   "display": "598 ms",
+   "default": 0.55,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 30,
+   "name": "D2 Hold",
+   "display": "Off",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 31,
+   "name": "D2 Light Amt",
+   "display": "20 %",
+   "default": 0.2,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 32,
+   "name": "D2 Light Src",
+   "display": "Room",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Room",
+    "LFO A",
+    "LFO B",
+    "Stick X",
+    "Stick Y",
+    "Sequencer",
+    "Noise 3",
+    "Noise 6"
+   ]
+  },
+  {
+   "index": 33,
+   "name": "D4 Saw 1",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 34,
+   "name": "D4 Saw 2",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 35,
+   "name": "D4 Saw 3",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 36,
+   "name": "D4 Saw 4",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 37,
+   "name": "D4 Saw 5",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 38,
+   "name": "D4 Tune 1",
+   "display": "C0",
+   "default": 0.3871,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 39,
+   "name": "D4 Tune 2",
+   "display": "C1",
+   "default": 0.05,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 40,
+   "name": "D4 Tune 3",
+   "display": "E2",
+   "default": 0.09519999999999999,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 41,
+   "name": "D4 Tune 4",
+   "display": "E3",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 42,
+   "name": "D4 Tune 5",
+   "display": "G4",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 43,
+   "name": "D4 Volt",
+   "display": "0 %",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 44,
+   "name": "D4 Attack",
+   "display": "50 ms",
+   "default": 0.35,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 45,
+   "name": "D4 Release",
+   "display": "598 ms",
+   "default": 0.55,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 46,
+   "name": "D4 Hold",
+   "display": "Off",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 47,
+   "name": "D4 Light Amt",
+   "display": "20 %",
+   "default": 0.2,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 48,
+   "name": "D4 Light Src",
+   "display": "Room",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Room",
+    "LFO A",
+    "LFO B",
+    "Stick X",
+    "Stick Y",
+    "Sequencer",
+    "Noise 3",
+    "Noise 6"
+   ]
+  },
+  {
+   "index": 49,
+   "name": "D5 Saw 1",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 50,
+   "name": "D5 Saw 2",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 51,
+   "name": "D5 Saw 3",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 52,
+   "name": "D5 Saw 4",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 53,
+   "name": "D5 Saw 5",
+   "display": "Saw",
+   "default": 0.5,
+   "kind": "choice",
+   "choices": [
+    "Mute",
+    "Saw",
+    "Light"
+   ]
+  },
+  {
+   "index": 54,
+   "name": "D5 Tune 1",
+   "display": "G1",
+   "default": 1.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 55,
+   "name": "D5 Tune 2",
+   "display": "G2",
+   "default": 1.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 56,
+   "name": "D5 Tune 3",
+   "display": "G3",
+   "default": 0.8095,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 57,
+   "name": "D5 Tune 4",
+   "display": "E4",
+   "default": 0.6,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 58,
+   "name": "D5 Tune 5",
+   "display": "G5",
+   "default": 0.6315999999999999,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 59,
+   "name": "D5 Volt",
+   "display": "0 %",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 60,
+   "name": "D5 Attack",
+   "display": "50 ms",
+   "default": 0.35,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 61,
+   "name": "D5 Release",
+   "display": "598 ms",
+   "default": 0.55,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 62,
+   "name": "D5 Hold",
+   "display": "Off",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 63,
+   "name": "D5 Light Amt",
+   "display": "20 %",
+   "default": 0.2,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 64,
+   "name": "D5 Light Src",
+   "display": "Room",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Room",
+    "LFO A",
+    "LFO B",
+    "Stick X",
+    "Stick Y",
+    "Sequencer",
+    "Noise 3",
+    "Noise 6"
+   ]
+  },
+  {
+   "index": 65,
+   "name": "Drift",
+   "display": "25 %",
+   "default": 0.25,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 66,
+   "name": "N3 Rate",
+   "display": "0.89 Hz",
+   "default": 0.45,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 67,
+   "name": "N3 Rate x10",
+   "display": "x1",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "x1",
+    "x10"
+   ]
+  },
+  {
+   "index": 68,
+   "name": "N3 Depth",
+   "display": "50 %",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 69,
+   "name": "N3 Divider",
+   "display": "/6",
+   "default": 0.25,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 70,
+   "name": "N3 Pitch",
+   "display": "C3 +40",
+   "default": 0.55,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 71,
+   "name": "N3 Range",
+   "display": "High",
+   "default": 1.0,
+   "kind": "choice",
+   "choices": [
+    "Low",
+    "High"
+   ]
+  },
+  {
+   "index": 72,
+   "name": "N3 Noise",
+   "display": "0 %",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 73,
+   "name": "N3 FM",
+   "display": "Off",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 74,
+   "name": "N3 AM",
+   "display": "On",
+   "default": 1.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 75,
+   "name": "N3 Attack",
+   "display": "32 ms",
+   "default": 0.3,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 76,
+   "name": "N3 Release",
+   "display": "387 ms",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 77,
+   "name": "N3 Hold",
+   "display": "Off",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 78,
+   "name": "N6 Rate",
+   "display": "0.89 Hz",
+   "default": 0.45,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 79,
+   "name": "N6 Rate x10",
+   "display": "x1",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "x1",
+    "x10"
+   ]
+  },
+  {
+   "index": 80,
+   "name": "N6 Depth",
+   "display": "50 %",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 81,
+   "name": "N6 Divider",
+   "display": "/6",
+   "default": 0.25,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 82,
+   "name": "N6 Pitch",
+   "display": "C3 +40",
+   "default": 0.55,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 83,
+   "name": "N6 Range",
+   "display": "High",
+   "default": 1.0,
+   "kind": "choice",
+   "choices": [
+    "Low",
+    "High"
+   ]
+  },
+  {
+   "index": 84,
+   "name": "N6 Noise",
+   "display": "0 %",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 85,
+   "name": "N6 FM",
+   "display": "Off",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 86,
+   "name": "N6 AM",
+   "display": "On",
+   "default": 1.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 87,
+   "name": "N6 Attack",
+   "display": "32 ms",
+   "default": 0.3,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 88,
+   "name": "N6 Release",
+   "display": "387 ms",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 89,
+   "name": "N6 Hold",
+   "display": "Off",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 90,
+   "name": "A Wave",
+   "display": "Saw",
+   "default": 0.4,
+   "kind": "choice",
+   "choices": [
+    "Sine",
+    "Triangle",
+    "Saw",
+    "Pulse",
+    "Skew",
+    "Sine Tri"
+   ]
+  },
+  {
+   "index": 91,
+   "name": "A Octave",
+   "display": "0",
+   "default": 0.4,
+   "kind": "choice",
+   "choices": [
+    "-2",
+    "-1",
+    "0",
+    "+1",
+    "+2",
+    "+3"
+   ]
+  },
+  {
+   "index": 92,
+   "name": "A Tune",
+   "display": "0.00 st",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 93,
+   "name": "A Sub",
+   "display": "0 %",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 94,
+   "name": "A Width",
+   "display": "50 %",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 95,
+   "name": "A PWM",
+   "display": "0 %",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 96,
+   "name": "A Attack",
+   "display": "4 ms",
+   "default": 0.15,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 97,
+   "name": "A Decay",
+   "display": "387 ms",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 98,
+   "name": "A Sustain",
+   "display": "70 %",
+   "default": 0.7,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 99,
+   "name": "A Release",
+   "display": "162 ms",
+   "default": 0.4,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 100,
+   "name": "A Hold",
+   "display": "Off",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 101,
+   "name": "A Loop",
+   "display": "Off",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 102,
+   "name": "B Wave",
+   "display": "Pulse",
+   "default": 0.6,
+   "kind": "choice",
+   "choices": [
+    "Sine",
+    "Triangle",
+    "Saw",
+    "Pulse",
+    "Skew",
+    "Sine Tri"
+   ]
+  },
+  {
+   "index": 103,
+   "name": "B Octave",
+   "display": "0",
+   "default": 0.4,
+   "kind": "choice",
+   "choices": [
+    "-2",
+    "-1",
+    "0",
+    "+1",
+    "+2",
+    "+3"
+   ]
+  },
+  {
+   "index": 104,
+   "name": "B Tune",
+   "display": "0.00 st",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 105,
+   "name": "B Sub",
+   "display": "0 %",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 106,
+   "name": "B Width",
+   "display": "50 %",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 107,
+   "name": "B PWM",
+   "display": "0 %",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 108,
+   "name": "B Attack",
+   "display": "4 ms",
+   "default": 0.15,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 109,
+   "name": "B Decay",
+   "display": "387 ms",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 110,
+   "name": "B Sustain",
+   "display": "70 %",
+   "default": 0.7,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 111,
+   "name": "B Release",
+   "display": "162 ms",
+   "default": 0.4,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 112,
+   "name": "B Hold",
+   "display": "Off",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 113,
+   "name": "B Loop",
+   "display": "Off",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 114,
+   "name": "FM A to B",
+   "display": "0 %",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 115,
+   "name": "Glide",
+   "display": "Off",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 116,
+   "name": "Drone 1 Pan",
+   "display": "L 60",
+   "default": 0.2,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 117,
+   "name": "Drone 1 Level",
+   "display": "70 %",
+   "default": 0.7,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 118,
+   "name": "Drone 2 Pan",
+   "display": "L 20",
+   "default": 0.4,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 119,
+   "name": "Drone 2 Level",
+   "display": "60 %",
+   "default": 0.6,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 120,
+   "name": "Noise 3 Pan",
+   "display": "R 40",
+   "default": 0.7,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 121,
+   "name": "Noise 3 Level",
+   "display": "45 %",
+   "default": 0.45,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 122,
+   "name": "Osc A Pan",
+   "display": "L 10",
+   "default": 0.45,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 123,
+   "name": "Osc A Level",
+   "display": "70 %",
+   "default": 0.7,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 124,
+   "name": "Osc B Pan",
+   "display": "R 10",
+   "default": 0.55,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 125,
+   "name": "Osc B Level",
+   "display": "55 %",
+   "default": 0.55,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 126,
+   "name": "Drone 4 Pan",
+   "display": "R 20",
+   "default": 0.6,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 127,
+   "name": "Drone 4 Level",
+   "display": "60 %",
+   "default": 0.6,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 128,
+   "name": "Drone 5 Pan",
+   "display": "R 60",
+   "default": 0.8,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 129,
+   "name": "Drone 5 Level",
+   "display": "50 %",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 130,
+   "name": "Noise 6 Pan",
+   "display": "L 40",
+   "default": 0.3,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 131,
+   "name": "Noise 6 Level",
+   "display": "45 %",
+   "default": 0.45,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 132,
+   "name": "Filter L",
+   "display": "5.7 kHz",
+   "default": 0.82,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 133,
+   "name": "Res L",
+   "display": "20 %",
+   "default": 0.2,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 134,
+   "name": "Type L",
+   "display": "LP",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "LP",
+    "BP"
+   ]
+  },
+  {
+   "index": 135,
+   "name": "Mod L",
+   "display": "0 %",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 136,
+   "name": "Mod Src L",
+   "display": "LFO A",
+   "default": 0.14285714285714285,
+   "kind": "choice",
+   "choices": [
+    "Room",
+    "LFO A",
+    "LFO B",
+    "Stick X",
+    "Stick Y",
+    "Sequencer",
+    "Noise 3",
+    "Noise 6"
+   ]
+  },
+  {
+   "index": 137,
+   "name": "Filter R",
+   "display": "6.5 kHz",
+   "default": 0.84,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 138,
+   "name": "Res R",
+   "display": "20 %",
+   "default": 0.2,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 139,
+   "name": "Type R",
+   "display": "LP",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "LP",
+    "BP"
+   ]
+  },
+  {
+   "index": 140,
+   "name": "Mod R",
+   "display": "0 %",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 141,
+   "name": "Mod Src R",
+   "display": "LFO B",
+   "default": 0.2857142857142857,
+   "kind": "choice",
+   "choices": [
+    "Room",
+    "LFO A",
+    "LFO B",
+    "Stick X",
+    "Stick Y",
+    "Sequencer",
+    "Noise 3",
+    "Noise 6"
+   ]
+  },
+  {
+   "index": 142,
+   "name": "Link",
+   "display": "On",
+   "default": 1.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 143,
+   "name": "Dist",
+   "display": "0 %",
+   "default": 0.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 144,
+   "name": "Gain",
+   "display": "30 %",
+   "default": 0.3,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 145,
+   "name": "Program L",
+   "display": "Shimmer",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Shimmer",
+    "Octave Echo",
+    "Reverse Echo",
+    "Mod Echo",
+    "Ring",
+    "Crush",
+    "Phase",
+    "Resonance"
+   ]
+  },
+  {
+   "index": 146,
+   "name": "Program R",
+   "display": "Mod Echo",
+   "default": 0.42857142857142855,
+   "kind": "choice",
+   "choices": [
+    "Shimmer",
+    "Octave Echo",
+    "Reverse Echo",
+    "Mod Echo",
+    "Ring",
+    "Crush",
+    "Phase",
+    "Resonance"
+   ]
+  },
+  {
+   "index": 147,
+   "name": "FX X",
+   "display": "40 %",
+   "default": 0.4,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 148,
+   "name": "FX Y",
+   "display": "55 %",
+   "default": 0.55,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 149,
+   "name": "FX Z",
+   "display": "40 %",
+   "default": 0.4,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 150,
+   "name": "Source X",
+   "display": "LFO A",
+   "default": 0.14285714285714285,
+   "kind": "choice",
+   "choices": [
+    "Room",
+    "LFO A",
+    "LFO B",
+    "Stick X",
+    "Stick Y",
+    "Sequencer",
+    "Noise 3",
+    "Noise 6"
+   ]
+  },
+  {
+   "index": 151,
+   "name": "Source Y",
+   "display": "LFO B",
+   "default": 0.2857142857142857,
+   "kind": "choice",
+   "choices": [
+    "Room",
+    "LFO A",
+    "LFO B",
+    "Stick X",
+    "Stick Y",
+    "Sequencer",
+    "Noise 3",
+    "Noise 6"
+   ]
+  },
+  {
+   "index": 152,
+   "name": "Source Z",
+   "display": "Room",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Room",
+    "LFO A",
+    "LFO B",
+    "Stick X",
+    "Stick Y",
+    "Sequencer",
+    "Noise 3",
+    "Noise 6"
+   ]
+  },
+  {
+   "index": 153,
+   "name": "Amount X",
+   "display": "0 %",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 154,
+   "name": "Amount Y",
+   "display": "0 %",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 155,
+   "name": "Amount Z",
+   "display": "0 %",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 156,
+   "name": "Blend",
+   "display": "40 %",
+   "default": 0.4,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 157,
+   "name": "LFO A Wave",
+   "display": "Triangle",
+   "default": 1.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 158,
+   "name": "LFO A Rate",
+   "display": "0.22 Hz",
+   "default": 0.35,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 159,
+   "name": "LFO A Speed",
+   "display": "x1",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "x1",
+    "x6",
+    "x10"
+   ]
+  },
+  {
+   "index": 160,
+   "name": "LFO B Wave",
+   "display": "Triangle",
+   "default": 1.0,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 161,
+   "name": "LFO B Rate",
+   "display": "0.89 Hz",
+   "default": 0.55,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 162,
+   "name": "LFO B Speed",
+   "display": "x1",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "x1",
+    "x6",
+    "x10"
+   ]
+  },
+  {
+   "index": 163,
+   "name": "Stick X",
+   "display": "50 %",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 164,
+   "name": "Stick Y",
+   "display": "50 %",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 165,
+   "name": "Stages",
+   "display": "5",
+   "default": 1.0,
+   "kind": "choice",
+   "choices": [
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "index": 166,
+   "name": "Seq Rate",
+   "display": "1.09 Hz",
+   "default": 0.45,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 167,
+   "name": "Seq Sync",
+   "display": "Free",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Free",
+    "1/2",
+    "1/4",
+    "1/8",
+    "1/8T",
+    "1/16"
+   ]
+  },
+  {
+   "index": 168,
+   "name": "Step 1",
+   "display": "20 %",
+   "default": 0.2,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 169,
+   "name": "Step 2",
+   "display": "60 %",
+   "default": 0.6,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 170,
+   "name": "Step 3",
+   "display": "35 %",
+   "default": 0.35,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 171,
+   "name": "Step 4",
+   "display": "85 %",
+   "default": 0.85,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 172,
+   "name": "Step 5",
+   "display": "50 %",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 173,
+   "name": "Gate 1",
+   "display": "On",
+   "default": 1.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 174,
+   "name": "Gate 2",
+   "display": "On",
+   "default": 1.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 175,
+   "name": "Gate 3",
+   "display": "On",
+   "default": 1.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 176,
+   "name": "Gate 4",
+   "display": "On",
+   "default": 1.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 177,
+   "name": "Gate 5",
+   "display": "On",
+   "default": 1.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 178,
+   "name": "Gate To",
+   "display": "None",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "None",
+    "Drone 1",
+    "Drone 2",
+    "Drone 4",
+    "Drone 5",
+    "Noise 3",
+    "Noise 6",
+    "Osc A",
+    "Osc B",
+    "All Drones"
+   ]
+  },
+  {
+   "index": 179,
+   "name": "Snap",
+   "display": "Off",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "Chromatic",
+    "Major",
+    "Minor",
+    "Minor Pent"
+   ]
+  },
+  {
+   "index": 180,
+   "name": "Root",
+   "display": "C",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "C",
+    "C#",
+    "D",
+    "D#",
+    "E",
+    "F",
+    "F#",
+    "G",
+    "G#",
+    "A",
+    "A#",
+    "B"
+   ]
+  },
+  {
+   "index": 181,
+   "name": "Pad Latch",
+   "display": "On",
+   "default": 1.0,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 182,
+   "name": "Plates",
+   "display": "Keys",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "Keys",
+    "Free"
+   ]
+  },
+  {
+   "index": 183,
+   "name": "Plate 1",
+   "display": "0.00 st",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 184,
+   "name": "Plate 2",
+   "display": "0.00 st",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 185,
+   "name": "Plate 3",
+   "display": "0.00 st",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 186,
+   "name": "Plate 4",
+   "display": "0.00 st",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 187,
+   "name": "Plate 5",
+   "display": "0.00 st",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 188,
+   "name": "Plate 6",
+   "display": "0.00 st",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 189,
+   "name": "Plate 7",
+   "display": "0.00 st",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 190,
+   "name": "Plate 8",
+   "display": "0.00 st",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 191,
+   "name": "Plate 9",
+   "display": "0.00 st",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 192,
+   "name": "Plate 10",
+   "display": "0.00 st",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 193,
+   "name": "Plate 11",
+   "display": "0.00 st",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 194,
+   "name": "Plate 12",
+   "display": "0.00 st",
+   "default": 0.5,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 195,
+   "name": "Play 1",
+   "display": "-",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "-",
+    "Play"
+   ]
+  },
+  {
+   "index": 196,
+   "name": "Play 2",
+   "display": "-",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "-",
+    "Play"
+   ]
+  },
+  {
+   "index": 197,
+   "name": "Play 3",
+   "display": "-",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "-",
+    "Play"
+   ]
+  },
+  {
+   "index": 198,
+   "name": "Play 4",
+   "display": "-",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "-",
+    "Play"
+   ]
+  },
+  {
+   "index": 199,
+   "name": "Play 5",
+   "display": "-",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "-",
+    "Play"
+   ]
+  },
+  {
+   "index": 200,
+   "name": "Play 6",
+   "display": "-",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "-",
+    "Play"
+   ]
+  },
+  {
+   "index": 201,
+   "name": "Play 7",
+   "display": "-",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "-",
+    "Play"
+   ]
+  },
+  {
+   "index": 202,
+   "name": "Play 8",
+   "display": "-",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "-",
+    "Play"
+   ]
+  },
+  {
+   "index": 203,
+   "name": "Play 9",
+   "display": "-",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "-",
+    "Play"
+   ]
+  },
+  {
+   "index": 204,
+   "name": "Play 10",
+   "display": "-",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "-",
+    "Play"
+   ]
+  },
+  {
+   "index": 205,
+   "name": "Play 11",
+   "display": "-",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "-",
+    "Play"
+   ]
+  },
+  {
+   "index": 206,
+   "name": "Play 12",
+   "display": "-",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "-",
+    "Play"
+   ]
+  },
+  {
+   "index": 207,
+   "name": "Stop",
+   "display": "-",
+   "default": 0.0,
+   "kind": "choice",
+   "choices": [
+    "-",
+    "Stop"
+   ]
+  }
+ ]
+}
